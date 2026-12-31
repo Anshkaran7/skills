@@ -1,58 +1,105 @@
-# /breakit
+<img src="assets/hero.svg" width="100%" alt="You ask if your app is secure and Claude says it's production-ready. Then /breakit opens the admin page without logging in, reads another user's data, buys the pro plan for ₹0 and finds an API key. Verdict: don't launch yet.">
 
-You: "is my app secure?"
+# Your AI built it. Now make it break it.
 
-Claude: "yes, it's production-ready ✅"
+Claude will build your entire app in one night, leave the front door wide open, and call it production-ready.
 
-Bro, it built the thing. Obviously it's gonna say yes.
-
-`/breakit` is a skill that makes your AI attack the app it just built, fix what broke, then attack again to prove it's fixed.
-
-## Install
+So stop asking "is it secure?" Type `/breakit` and it attacks its own code, fixes what broke, then attacks again to prove the fix works.
 
 ```bash
 npx skills add Anshkaran7/breakit
 ```
 
-Or without npx, for Claude Code:
+You get two skills:
 
-```bash
-mkdir -p ~/.claude/skills/breakit && curl -fsSL https://raw.githubusercontent.com/Anshkaran7/breakit/main/skills/breakit/SKILL.md -o ~/.claude/skills/breakit/SKILL.md
-```
+| | Type this | What happens |
+|---|---|---|
+| 🔨 | `/breakit` | Attacks your app before a bored teenager does |
+| 🧹 | `/deslop` | Removes everything that makes your UI scream "AI made this" |
 
-This replaces any skill you already have with the same name.
+They work in Claude Code, Codex, Cursor and [other agents](https://github.com/vercel-labs/skills). If yours doesn't use slash commands, just ask it to "use the breakit skill".
 
-## Use
+---
 
-Type this in Claude Code after you build a feature, or before you launch:
+## 🔨 /breakit
 
 ```
 /breakit
-```
-
-Want it to focus on one thing?
-
-```
 /breakit the checkout flow
 ```
 
-Using another AI tool? Paste [SKILL.md](skills/breakit/SKILL.md) as a normal prompt.
+| Step | What it tries on your app |
+|---|---|
+| **1. Break in** | Opens private pages logged out, reads other users' data, runs admin actions from a normal account |
+| **2. Open the database** | Skips your UI and hits Supabase or Firebase directly with the public key |
+| **3. Get it for free** | Changes the price, fakes payment webhooks, spends the same credit twice |
+| **4. Send garbage** | Injection, XSS, broken values, files that are way too big |
+| **5. Steal the keys and the money** | Hunts for leaked secrets, and for routes that can run up your bill |
+| **6. Mobile and AI apps** | Token storage, deep links, prompt injection |
+| **7. Fix it and prove it** | Writes a failing test, fixes the cause, runs the same attack again |
+| **8. Report like a friend** | Plain words, what it couldn't test, and one answer: launch, or don't launch yet |
 
-## What it attacks
+No payments? No login? No problem, it skips what you don't have.
 
-- **Access:** private pages, admin actions, other users' and other teams' data
-- **Database:** Supabase and Firebase rules, public files, leaky API responses
-- **Payments:** changed prices, fake webhooks, credits spent twice, endless free trials
-- **Inputs:** injection, XSS, bad uploads, garbage values
-- **Keys and costs:** leaked secrets, missing rate limits, old packages
-- **Mobile and AI apps:** token storage, deep links, prompt injection
+[Read the full skill →](skills/breakit/SKILL.md)
 
-It skips what your app doesn't have, and ends with one answer: launch, or don't launch yet.
+---
 
-## Good to know
+## 🧹 /deslop
 
-- Only run it on your own app, on a local or test version. Never on production.
-- Commit your work first, because it changes code.
-- It catches a lot of the dumb stuff, but it's not a replacement for a real pentest.
+<img src="assets/deslop.svg" width="100%" alt="Before: an invoice dashboard with purple gradients, badges, cards inside cards and emoji. After: the same dashboard with one clear total, a simple list of invoices and one button.">
 
-Made by [Karan](https://x.com/itsmeekaran). MIT licensed.
+You ask Claude to make your website look premium and it adds another gradient.
+
+`/deslop` goes through your real screens and removes what nobody needed: filler copy, cards inside cards, random badges, purple glows. Then it fixes layout, type, spacing and interactions, and checks every screen again from 1440px down to 390px.
+
+```
+/deslop
+/deslop the settings page
+```
+
+It asks before any major redesign, and it's told not to break your existing features.
+
+This started as [a post on X](https://x.com/itsmeekaran/status/2136545118132011385) that 3,800+ people bookmarked.
+
+[Read the full skill →](skills/deslop/SKILL.md)
+
+---
+
+## Install
+
+**Pick your agent from a menu:**
+
+```bash
+npx skills add Anshkaran7/breakit
+```
+
+**Claude Code, available in every project:**
+
+```bash
+npx skills add Anshkaran7/breakit -g -a claude-code
+```
+
+**Only one skill:**
+
+```bash
+npx skills add Anshkaran7/breakit --skill breakit
+```
+
+**No terminal:** open either skill file, copy it, and paste it into your AI as a normal prompt.
+
+Installing replaces any skill you already have with the same name in that location.
+
+## Before you run it
+
+- **Commit first.** Both skills change your code.
+- **Your own app only.** Run `/breakit` on a local or test version, never on production.
+- **It's not a real pentest.** It's there to catch the dumb stuff before someone else does. If you handle sensitive data, get a professional too.
+
+## Found something stupid?
+
+Tell me the dumbest thing it found: [@itsmeekaran](https://x.com/itsmeekaran). No judgement. Ok, maybe a little.
+
+And if it saved you, drop a ⭐ so the next person finds it before the teenager does.
+
+MIT licensed. Steal it.

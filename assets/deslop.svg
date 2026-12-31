@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-label="Before: a dashboard full of gradients, badges and nested cards. After: the same dashboard with one clear number, a simple list and one button.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs>
+<rect width="600" height="500" fill="#17112b"/><rect x="600" width="600" height="500" fill="#f6f4ef"/>
+<g fill="#fff">
+<rect x="40" y="34" width="132" height="28" rx="14" fill="url(#g)"/><text x="106" y="53" text-anchor="middle" font-size="13" font-weight="700">✨ AI-POWERED</text>
+<rect x="182" y="34" width="70" height="28" rx="14" fill="#3b2a6b"/><text x="217" y="53" text-anchor="middle" font-size="13" font-weight="700">NEW 🚀</text>
+<text x="40" y="112" font-size="34" font-weight="800">Supercharge Your Invoices</text>
+<text x="40" y="142" font-size="16" fill="#b9add9">Unlock seamless, effortless, next-gen billing magic.</text>
+<g fill="#241a45" stroke="#7c3aed"><rect x="40" y="170" width="165" height="130" rx="24"/><rect x="217" y="170" width="165" height="130" rx="24"/><rect x="394" y="170" width="165" height="130" rx="24"/></g>
+<g fill="#322459" stroke="#ec4899"><rect x="54" y="184" width="137" height="102" rx="18"/><rect x="231" y="184" width="137" height="102" rx="18"/><rect x="408" y="184" width="137" height="102" rx="18"/></g>
+<g text-anchor="middle"><text x="122" y="234" font-size="30" font-weight="800">3 ✨</text><text x="299" y="234" font-size="30" font-weight="800">99%</text><text x="476" y="234" font-size="30" font-weight="800">∞</text>
+<g font-size="12" fill="#b9add9"><text x="122" y="262">TOTAL INVOICES</text><text x="299" y="262">HAPPINESS</text><text x="476" y="262">POSSIBILITIES</text></g></g>
+<rect x="40" y="322" width="519" height="62" rx="24" fill="#241a45" stroke="#7c3aed"/><text x="64" y="359" font-size="16">🎉 You're doing amazing! Keep crushing it!</text>
+<rect x="40" y="406" width="250" height="56" rx="28" fill="url(#g)"/><text x="165" y="440" text-anchor="middle" font-size="17" font-weight="700">✨ Get Started ✨</text>
+<rect x="305" y="406" width="254" height="56" rx="28" fill="url(#g)"/><text x="432" y="440" text-anchor="middle" font-size="17" font-weight="700">🚀 Learn More</text>
+</g>
+<g fill="#191814">
+<text x="650" y="68" font-size="24" font-weight="650">Invoices</text>
+<rect x="1010" y="40" width="140" height="42" rx="7"/><text x="1080" y="67" text-anchor="middle" font-size="16" font-weight="600" fill="#fff">New invoice</text>
+<text x="650" y="150" font-size="46" font-weight="700">₹84,000</text><text x="650" y="180" font-size="16" fill="#6a665c">unpaid across 3 invoices</text>
+<g stroke="#d9d5ca"><path d="M650 220H1150M650 286H1150M650 352H1150M650 418H1150"/></g>
+<g font-size="18"><text x="650" y="259">Northside Dental</text><text x="650" y="325">Hill Road Bakery</text><text x="650" y="391">Kite Studio</text>
+<g text-anchor="end"><text x="1150" y="259">₹42,000</text><text x="1150" y="325">₹30,000</text><text x="1150" y="391">₹12,000</text></g>
+<g text-anchor="end" font-size="16" fill="#6a665c"><text x="1030" y="259" fill="#b3261e">9 days late</text><text x="1030" y="325">due Friday</text><text x="1030" y="391">due 14 Jan</text></g></g>
+</g>
+</svg>
