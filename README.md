@@ -7,7 +7,7 @@ Claude will build your entire app in one night, leave the front door wide open, 
 So stop asking "is it secure?" Type `/breakit` and it attacks its own code, fixes what broke, then attacks again to prove the fix works.
 
 ```bash
-npx skills add Anshkaran7/breakit
+npx skills add Anshkaran7/skills
 ```
 
 You get two skills:
@@ -71,19 +71,19 @@ This started as [a post on X](https://x.com/itsmeekaran/status/21365451181320113
 **Pick your agent from a menu:**
 
 ```bash
-npx skills add Anshkaran7/breakit
+npx skills add Anshkaran7/skills
 ```
 
 **Claude Code, available in every project:**
 
 ```bash
-npx skills add Anshkaran7/breakit -g -a claude-code
+npx skills add Anshkaran7/skills -g -a claude-code
 ```
 
 **Only one skill:**
 
 ```bash
-npx skills add Anshkaran7/breakit --skill breakit
+npx skills add Anshkaran7/skills --skill breakit
 ```
 
 **No terminal:** open either skill file, copy it, and paste it into your AI as a normal prompt.
