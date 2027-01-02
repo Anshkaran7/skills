@@ -66,6 +66,14 @@ This started as [a post on X](https://x.com/itsmeekaran/status/21365451181320113
 
 ---
 
+## 🔋 Limit left? Use these 5 prompts
+
+Got Claude or Codex usage left and no idea what to do with it? Copy one: clean up the code, check the security, make it fast, write real tests, or turn repeated work into a skill. Nothing to install.
+
+[Get the 5 prompts →](PROMPTS.md)
+
+---
+
 ## Install
 
 **Pick your agent from a menu:**
